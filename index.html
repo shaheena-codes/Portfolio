@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Shaheena Jamali | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b1020;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #11182b;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: radial-gradient(circle, #25204c, #0b1020 70%);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #a78bfa;
+}
+
+.hero p {
+    color: #cbd5e1;
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #6d28d9;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    text-align: center;
+    color: #a78bfa;
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+.about {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background: #1c2540;
+    padding: 15px 25px;
+    border: 1px solid #8b5cf6;
+    border-radius: 12px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.project {
+    background: #172039;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #303b5a;
+    transition: .3s;
+}
+
+.project:hover {
+    transform: translateY(-7px);
+    border-color: #a78bfa;
+}
+
+.project h3 {
+    color: #a78bfa;
+    margin-bottom: 10px;
+}
+
+.contact {
+    text-align: center;
+    color: #cbd5e1;
+}
+
+footer {
+    background: #11182b;
+    padding: 20px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Shaheena.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <p>Hello, Welcome to My Portfolio</p>
+        <h1>I'm <span>Shaheena Jamali</span></h1>
+        <p>Creative Mind | Learner | Future Professional</p>
+        <p>📍 Larkana, Sindh, Pakistan</p>
+        <a href="#about" class="btn">Explore My Portfolio</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>
+            My name is Shaheena Jamali. I am from Larkana,
+            Sindh, Pakistan. Welcome to my personal portfolio!
+            This website is a place to introduce myself,
+            showcase my skills, share my projects and connect
+            with people.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">My Skills</h2>
+    <div class="skills">
+        <div class="skill">Communication</div>
+        <div class="skill">Creativity</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Learning</div>
+        <div class="skill">Teamwork</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects">
+        <div class="project">
+            <h3>My Portfolio</h3>
+            <p>A personal website introducing Shaheena Jamali.</p>
+        </div>
+
+        <div class="project">
+            <h3>Creative Work</h3>
+            <p>A space to showcase creative ideas and work.</p>
+        </div>
+
+        <div class="project">
+            <h3>Future Projects</h3>
+            <p>More exciting projects coming soon!</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact">
+        <p>I'd love to connect with you!</p>
+        <p>📍 Larkana, Sindh, Pakistan</p>
+        <a href="mailto:your-email@example.com" class="btn">
+            Email Me
+        </a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Shaheena Jamali | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
